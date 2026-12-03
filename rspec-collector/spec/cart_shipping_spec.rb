@@ -11,4 +11,9 @@ RSpec.describe KiteShopCart do
       expect(KiteShopCart.shipping(99)).to eq(10)
     end
   end
+
+
+  it "failed"
+    expect(1).to eq(2)
+  end
 end

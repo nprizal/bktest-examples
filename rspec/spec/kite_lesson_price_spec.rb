@@ -11,8 +11,4 @@ RSpec.describe KiteLesson do
     skip "The flying school has not approved rates for school groups"
     expect(KiteLesson.total(1, 12)).to eq(90)
   end
-
-  it "failed"
-    expect(1).to eq(2)
-  end
 end
