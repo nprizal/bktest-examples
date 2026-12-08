@@ -14,7 +14,7 @@ RSpec.describe KiteShopCart do
 
 
   it "failed but passed on retry" do
-    retried = env["BUILDKITE_RETRY_COUNT"].to_i > 0
+    retried = ENV["BUILDKITE_RETRY_COUNT"].to_i > 0
     expect(retried).to eq(true)
   end
 end
