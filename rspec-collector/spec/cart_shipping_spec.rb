@@ -13,7 +13,7 @@ RSpec.describe KiteShopCart do
   end
 
 
-  it "failed"
+  it "failed" do
     expect(1).to eq(2)
   end
 end
