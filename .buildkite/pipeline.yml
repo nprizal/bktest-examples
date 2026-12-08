@@ -17,6 +17,6 @@ steps:
               test-runner: rspec
               result-path: tmp/rspec.json
               upload-results: false
-              client-version: "${BKTEST_VERSION:-3.7.0}"
+              client-version: "${BKTEST_VERSION:-3.8.0}"
           - mise#v1.1.6:
               dir: rspec-collector
